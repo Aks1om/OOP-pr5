@@ -1,4 +1,3 @@
-package pr5;
 
 import java.util.Comparator;
 

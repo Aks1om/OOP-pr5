@@ -1,4 +1,3 @@
-package pr5;
 
 public class Student implements Comparable<Student> {
     private final String name;
